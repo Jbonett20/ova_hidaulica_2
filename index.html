@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA - ESING - HIDRAULICA II</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intro.js@7.2.0/minified/introjs.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./assets/dist/sass/animate.min.css">
+    <!-- Enlace de Font Awesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- Logo como imagen -->
+        <div class="logo">
+            <img src="img/LogoHeader.png" alt="Logo" class="logo-img">
+        </div>
+        <div>
+            <p style="margin-top: 2%;">OVA: HIDRAULICA II</p>
+        </div>
+        <div>
+            <p style="margin-top: 2%;" id="NameUsr">BIENVENIDO</p>
+        </div>
+        <div class="logo_salir">
+            <!--   <img  src="assets/dist/images/usuario.png" alt="Usuario en Dimar Blackboard"> -->
+            <button class="boton" id="recursos-btn" style="min-width: 65px;" data-step="5"
+                data-intro="<p>Haz clic aquí para explorar más contenido útil.</p>
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                Recursos
+            </button>
+            <button class="salir boton" id="SalirBtn" style="min-width: 65px;">Salir</button>
+        </div>
+
+    </header>
+
+    <div class="main-content">
+        <div class="modulos">
+            <div class="modulo module" id="mod1" data-step="1"
+                data-intro="En esta parte encontrará el progreso de cada uno de los modulos de acuerdo con la diapositiva en la que estes
+            <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="porcentaje-esfera" id="module_1">0%</div>
+                <p>Modulo 1</p>
+            </div>
+
+            <div class="barra-lateral" data-step="2"
+                data-intro="Por otro lado aqui podras encontrar el progreso general del curso
+        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="progreso">
+                    <div class="barra-llena avanceTotal">0%</div>
+
+                </div>
+                <p>Progreso Total</p>
+            </div>
+        </div>
+        <input type="hidden" name="finalizado" id="finalizado" value="NO">
+        <div class="class modulo1">
+            <div class="contenido">
+
+
+                <div class="info" id="conten_modulo1">
+                    <!-- Módulo 1 -->
+                    <div id="module_1" class="modul">
+                        <!-- Diapositiva 1 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_1">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Flujo en Canales Abiertos</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                El flujo en canales abiertos se caracteriza por la presencia de una superficie libre que
+                                está expuesta a la atmósfera. A diferencia del flujo en tuberías, en este tipo de flujo,
+                                la presión sobre la superficie libre es constante e igual a la presión atmosférica.
+
+                                Los canales abiertos son esenciales en la ingeniería civil para sistemas de riego,
+                                drenaje, transporte de agua, y control de inundaciones. Este tipo de flujo es más
+                                complejo de analizar debido a la variabilidad de la profundidad y la velocidad del agua.
+
+                            </p>
+                            <div style="text-align: center; padding-left: 5%;" class="responsive-image">
+                                <img style="width: 70%; max-width: 110px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig1.png">
+                                <p style="text-align: center; font-size: 14px; padding-left: 2%;">
+                                    <strong>Fig 1.</strong>
+                                    En el flujo en conductos cerrados, la sección transversal está fijada por las
+                                    paredes internas de la tubería, y generalmente es constante. Por lo contrario, en el
+                                    flujo en canales abiertos, la sección transversal no es fija, variando con el flujo.
+                                    En el flujo en conductos cerrados la rugosidad varía desde latón suave a tuberías
+                                    corroídas; en el flujo en canales abiertos la rugosidad varía desde vidrio acrílico
+                                    (un tipo muy suave de plástico) a la de los cauces fluviales naturales y sus
+                                    llanuras de inundación adyacentes
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 2 -->
+                        <div class="slide animate__animated animate__fadeInLeft" id="con_mod_1_2"
+                            style="display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Tipos de flujo en canales abiertos</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                El flujo en canales abiertos se clasifica según los siguientes criterios:
+                                Según la variación de la profundidad con respecto al tiempo:
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>Flujo permanente:</strong>La profundidad del flujo (y) y otros parámetros
+                                hidráulicos no cambian con el tiempo.
+                                Ejemplo: un canal que transporta un caudal constante.
+
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>Flujo no permanente:</strong>Los parámetros del flujo cambian con el tiempo.
+                                Ejemplo: una avenida de agua en un río.
+                                Según la variación de la profundidad con respecto a la longitud del canal
+
+                            </p>
+                            <div style="text-align: center; padding-left: 5%;" class="responsive-image">
+                                <img style="width: 70%; max-width: 200px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig2.png">
+                                <p style="text-align: center; font-size: 14px; padding-left: 2%;">
+                                    <strong> Fig 2.</strong>
+                                    Existen dos tipos de canales: (1) naturales, y (2) artificiales. Los canales
+                                    naturales son formados por la naturaleza a través de acciones geológicas,
+                                    geomorfológicas, e hidrológicas. Todas las corrientes naturales de agua, desde la
+                                    más pequeña hasta la más grande, se conocen como canales naturales. La Fig. 2
+                                    muestra un arroyo, ejemplo de un canal con poco flujo de agua.
+
+                                </p>
+                                <p style="text-align: center; font-size: 14px; padding-left: 2%;">
+                                    La Fig. 2
+                                    muestra un arroyo, ejemplo de un canal con poco flujo de agua.
+
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_3" style="display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Tipos de flujo en canales abiertos</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>Flujo uniforme:</strong>La profundidad, la velocidad y la sección transversal
+                                permanecen constantes a lo largo de la longitud del canal.
+                                Flujo gradualmente variado: La profundidad cambia de manera gradual a lo largo del canal
+                                debido
+                                a una pendiente, una obstrucción o un cambio en la sección.
+
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>Flujo rápidamente variado:</strong>La profundidad cambia abruptamente, como
+                                ocurre en un resalto hidráulico o en la entrada a una estructura hidráulica.
+                                Según el régimen del flujo (basado en el número de Froude).
+
+
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>Flujo subcrítico:</strong>Dominado por fuerzas gravitatorias, con baja velocidad
+                                y alta profundidad.
+                                Flujo crítico: Equilibrio entre las fuerzas inerciales y gravitatorias; ocurre en
+                                condiciones de máxima eficiencia hidráulica.
+                                Flujo supercrítico: Dominado por fuerzas inerciales, con alta velocidad y baja
+                                profundidad.
+
+
+                            </p>
+                            <div style="text-align: center;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig3.png">
+                                <p style="text-align:center; font-size: 14px; padding-left: 2%;">
+                                    Una sección trapezoidal es una de las formas más comunes utilizadas en el diseño de
+                                    canales abiertos debido a su eficiencia
+                                    hidráulica y adaptabilidad a diferentes condiciones del terreno.
+
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 4 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_4"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Definición y características del flujo uniforme</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                El flujo uniforme es una condición hidráulica que ocurre cuando las características del
+                                flujo, como la profundidad, la velocidad y la sección transversal del canal, permanecen
+                                constantes a lo largo de una longitud específica del canal. Esto implica que no hay
+                                variaciones espaciales en los parámetros hidráulicos, aunque puede haber cambios
+                                temporales
+                                si el flujo es no permanente.
+                            </p>
+                            <div style="text-align: center; margin-left: 10px; padding-left: 2%">
+                                <img style="width: 50%; max-width: 100px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig5.png">
+                                <p style="text-align:center; font-size: 14px;">
+                                    <strong>Fig 4.</strong> Ecuación de Manning
+                                </p>
+                            </div>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Características principales del flujo uniforme:</strong> Velocidad constante: La
+                                velocidad del agua en
+                                cualquier sección transversal es constante en la dirección del flujo.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Profundidad constante:</strong> La profundidad del flujo no cambia a lo largo
+                                del canal.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Equilibrio de fuerzas:</strong> La fuerza gravitatoria que impulsa el agua hacia
+                                abajo por la pendiente
+                                del canal se equilibra exactamente con las fuerzas resistivas debidas a la fricción con
+                                el fondo y las paredes
+                                del canal. El flujo uniforme es esencial para el diseño y análisis de canales a
+                                superficie libre porque
+                                representa una condición estable y predecible, lo que facilita el cálculo de parámetros
+                                hidráulicos y la
+                                evaluación del rendimiento del canal.
+                            </p>
+                            <div style="display: flex; justify-content: center; gap: 20px; margin-top: 20px;">
+                                <div style="text-align: center;">
+                                    <img style="width: 80%; max-width: 200px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/fig4.png">
+                                    <p style="text-align:center; font-size: 14px;">
+                                        <strong>Fig 4.</strong> Ecuación de Chezy.
+                                    </p>
+                                </div>
+                                <div style="text-align: center;">
+                                    <img style="width: 80%; max-width: 200px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/fig6.png">
+                                    <p style="text-align:center; font-size: 14px;">
+                                        <strong>Fig 4.</strong> Perfiles de secciones compuestas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Diapositiva 5 -->
+                        <div class="slide animate__animated animate__fadeInLeft" id="con_mod_1_5"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Cálculo y Diseño de Canales en Flujo Uniforme</h3><br>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                La ecuación de Manning es una fórmula empírica ampliamente utilizada en hidráulica para calcular el flujo uniforme en canales abiertos. Describe la relación entre la velocidad del flujo, 
+                                la pendiente hidráulica, las propiedades geométricas del canal y su rugosidad.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Fórmula general de Manning:</strong> 
+                                
+                            </p>
+                            <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                src="assets/dist/images/for_manning.png">
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Derivación:</strong> La ecuación se fundamenta en principios experimentales y combina conceptos del flujo uniforme, como los de Chézy y Darcy-Weisbach. La derivación incorpora el balance entre fuerzas gravitacionales y de fricción en el flujo, 
+                                adaptando coeficientes específicos para canales abiertos con diversas rugosidades.
+                            </p>
+                           
+                                <div style="text-align: center; margin-left: 10px;">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/fig7.png">
+                                 
+                                </div>
+                                    
+                                    <p style="text-align: left; font-size: 14px;">
+                                        <strong>Fig 7.</strong> El almacenamiento de agua es crucial para el
+                                        funcionamiento de los ecosistemas y
+                                        para satisfacer las necesidades humanas.Las compuertas en canales son estructuras hidráulicas diseñadas para regular, desviar, medir o detener el flujo de agua. Se utilizan ampliamente en sistemas de riego, canales de navegación, plantas hidroeléctricas, control de inundaciones y sistemas de drenaje. Estas estructuras permiten un control eficiente del
+                                        flujo en canales revestidos y no revestidos, mejorando su funcionalidad y operación.
+                                    </p>
+                        </div>
+
+                        <!-- Diapositiva 6 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_6"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Cálculo y Diseño de Canales en Flujo Uniforme</h3><br>
+                      
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Aplicaciones:</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>1.</strong>Diseño de canales abiertos, tanto revestidos como naturales.
+                            </p>
+                    
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>2.</strong> Cálculo de velocidades y caudales en sistemas de riego, drenaje y alcantarillado.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>3.</strong>Análisis de flujo en cauces naturales, incluyendo estudios hidrológicos
+                            </p>
+                            <div style="text-align: center; margin-left: 10px;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig8.png">
+                                <p style="text-align: left; font-size: 14px; padding-top: 1%;">
+                                    <strong>Fig 8. Canal revestido
+                                    </strong>
+                                    Los canales revestidos son conducciones hidráulicas cuya superficie está recubierta con materiales artificiales como concreto, mampostería, asfalto o geomembranas, diseñados para mejorar la eficiencia hidráulica, minimizar las pérdidas por infiltración, y proteger contra erosión o sedimentación. Este tipo de canales es ampliamente utilizado en sistemas de riego, drenaje urbano, control de inundaciones y proyectos hidroeléctricos
+                                    
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 7 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_7"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Cálculo y Diseño de Canales en Flujo Uniforme</h3><br>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Diseño de Canales: Canales Erosionables y No Erosionables</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                El diseño de canales implica adaptarse a las características del suelo, el flujo y el propósito del sistema. Una de las principales clasificaciones
+                                de canales se basa en su interacción con el terreno y la susceptibilidad a la erosión:
+                            </p>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>canales erosionables y no erosionables.</strong> 
+                            </p>
+                            <p style="text-align:center; font-size: 18px; padding-left: 1%;">
+                                <strong>Características Principales:</strong> 
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Material del Canal:</strong> Suelo natural, sin revestimiento artificial.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Rugosidad:</strong> Alta (n entre 0.02 y 0.04), dependiendo del tipo de suelo y vegetación.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Erosión y Sedimentación:</strong> Pueden experimentar erosión del lecho y de las orillas, así como sedimentación si el transporte de sólidos es significativo.
+                            </p>
+                            <div style="text-align: center; margin-left: 10px;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig9.png">
+                                <p style="text-align: left; font-size: 14px; padding-top: 1%;">
+                                    <strong>Fig 9.</strong>Compuerta deslizante
+                                    Una compuerta plana deslizante de fondo es un dispositivo hidráulico diseñado para regular, derivar o detener el flujo de agua en canales, estructuras de almacenamiento, o sistemas hidráulicos. Este tipo de compuerta se coloca en el fondo del canal o estructura y se desplaza de manera vertical para controlar el paso del agua. Es ampliamente utilizada en obras de irrigación, 
+                                    centrales hidroeléctricas, sistemas de drenaje y presas.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 8 -->
+                        <div class="slide animate__animated animate__fadeInLeft" id="con_mod_1_8"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Cálculo y Diseño de Canales en Flujo Uniforme</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Diseño Hidráulico de Canales Erosionables:</strong> El diseño debe equilibrar la velocidad del flujo para evitar:
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Velocidad excesiva:</strong> Que provoque erosión.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Velocidad insuficiente:</strong> Que cause sedimentación.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Velocidad crítica de erosión:</strong> Se calcula en función de la resistencia del suelo, utilizando gráficos empíricos o 
+                                tablas de velocidad permisible para diferentes tipos de suelos.
+                            </p>
+                            <div style="text-align: center; margin-left: 10px;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig10.png">
+                                <p style="text-align: left; font-size: 14px; padding-top: 1%;">
+                                    <strong>Fig 10.</strong>
+                                    El diseño hidráulico de estructuras como canales, cajas hidráulicas (box culverts), cunetas y pasos es fundamental en proyectos de ingeniería civil. Estas estructuras permiten el manejo eficiente del agua, ya sea en sistemas de drenaje, irrigación o control de avenidas. A continuación, se describen los principales aspectos relacionados con estas estructuras.
+                                    
+                                </p>
+                            </div>
+                            <p style="text-align: left; font-size: 18px; padding-top: 1%;">
+                                <strong>Criterios de diseño:</strong> 
+                            </p>
+                            <ul style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <li>Selección de pendientes bajas para evitar velocidades altas.</li>
+                                <li>Ampliación de la sección del canal para reducir la velocidad.</li>
+                                <li>Uso de vegetación o materiales como riprap para estabilizar las orillas.
+                                </li>
+                            </ul>
+                         
+                        </div>
+
+                        <!-- Diapositiva 9 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_9"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Cálculo y Diseño de Canales en Flujo Uniforme</h3><br>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Aplicaciones Comunes:</strong>
+                                <ul style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                    <li>Sistemas de riego en áreas rurales.</li>
+                                    <li>Drenajes en zonas agrícolas.</li>
+                                    <li>Desviaciones temporales de cauces naturales.
+                                    </li>
+                                </ul>
+                            </p>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Canales No Erosionables</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                Estos canales están diseñados para ser resistentes a la erosión mediante 
+                                el uso de revestimientos estructurales o materiales que protegen el lecho y las paredes.
+                            </p>
+                            <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                                <strong>Características Principales</strong>
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <ul style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                    <li><strong>Material del Canal:</strong>Revestimiento de concreto, ladrillo, roca, o materiales compuestos.</li>
+                                    <li><strong>Rugosidad:</strong>Baja (nnn entre 0.012 y 0.016), lo que permite un flujo más eficiente</li>
+                                    <li><strong>Durabilidad:</strong>Alta resistencia a la erosión y al desgaste hidráulico.</li>
+                                    
+                                </ul>
+                            </p>
+                            <div style="display: flex; gap: 20px;">
+                                
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/fig11.png">
+                                        <p style="text-align: center; font-size: 14px;">
+                                            <strong>Fig. 11 HecRAS.</strong> HEC-RAS (Hydrologic Engineering Center's River Analysis System) es una herramienta ampliamente utilizada en ingeniería hidráulica para modelar sistemas de flujo en canales abiertos y estructuras hidráulicas. Diseñada por el U.S. Army Corps of Engineers, permite analizar diferentes condiciones
+                                             de flujo y diseñar estructuras de control y transporte de agua.
+                                        </p>
+                                                               
+                            </div>
+                            <p style="text-align: center; font-size: 14px;">
+                                <strong>Aplicaciones Principales de HEC-RAS.</strong>Modelación de flujo unidimensional y bidimensional (1D/2D):
+
+                                Análisis de flujo uniforme y gradualmente variado en canales naturales y artificiales.
+                                Evaluación de flujos permanentes y no permanentes.
+                                Diseño y análisis hidráulico de estructuras:
+                                
+                                Puentes, alcantarillas, compuertas y vertederos.
+                                Estimación de tirantes y velocidades en secciones complejas.
+                                Evaluación de riesgo de inundaciones:
+                                
+                                Modelación de avenidas y delimitación de zonas de inundación.
+                                Simulación de interacción hidráulica:
+                                
+                                Entre cauces, llanuras de inundación y estructuras.
+                                
+                            </p>
+                        </div>
+
+                        <!-- diapositiva 10-->
+            
+                         <div class="slide animate__animated animate__fadeInLeft" id="con_mod_1_10"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Cálculo y Diseño de Canales en Flujo Uniforme</h3><br>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Diseño Hidráulico de Canales No Erosionables</strong> 
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                El diseño permite utilizar mayores pendientes y velocidades, ya que el revestimiento protege el canal de la erosión.
+                            </p>
+                            <p style="text-align: justify; font-size: 18px; padding-left: 1%;">
+                                <strong>Ventajas del revestimiento:</strong> 
+                            </p>
+                            <ul style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <li>Reducción de la pérdida de agua por infiltración.</li>
+                                <li>Mayor capacidad de transporte debido a menores valores de rugosidad</li>
+                                <li>Baja necesidad de mantenimiento a largo plazo.
+                                </li>
+                            </ul>
+                        
+                            <p style="text-align: left; font-size: 18px; padding-top: 1%;">
+                                <strong>Criterios de diseño:</strong> 
+                            </p>
+                            <ul style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <li>Selección del material de revestimiento adecuado para soportar las condiciones hidráulicas y climáticas.</li>
+                                <li>Optimización de la sección del canal para minimizar costos de construcción y maximizar la capacidad.</li>
+                                <li>Protección contra fallas estructurales utilizando juntas de expansión en revestimientos rígidos.
+                                </li>
+                            </ul>
+
+                            <p style="text-align: left; font-size: 18px; padding-top: 1%;">
+                                <strong>Aplicaciones Comune:</strong> 
+                            </p>
+                            <ul style="text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <li>Canales de riego permanentes.</li>
+                                <li>Sistemas de drenaje urbano.
+                                  </li>
+                                <li>Canales de desvío en proyectos hidroeléctricos
+                                </li>
+                            </ul>
+                         
+                     </div>
+    <!-- Diapositiva 12-->
+    <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_11"
+                        style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                        <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                        <h3>Aplicaciones del flujo uniforme y la hidráulica de canales en Ingeniería Civil</h3><br>
+                        <p style="text-align: center; font-size: 18px; padding-left: 1%;">
+                            La hidráulica de canales es fundamental en la ingeniería civil, ya que aborda el estudio del flujo de agua en canales abiertos, naturales o artificiales. Estas aplicaciones son esenciales para el diseño, análisis y construcción de infraestructuras hidráulicas, 
+                            que son críticas para el desarrollo sostenible y la gestión de recursos hídricos.
+                        </p>
+
+                        <div style="display: flex; gap: 20px;">
+                            
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig12.png">
+                                    <p style="text-align: center; font-size: 14px;">
+                                        <strong>Fig. 12</strong> Ejemplo de diseños hidráulicos por medio de flujo uniforme.
+                                    </p>
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/fig13.png">
+                                    
+                                                           
+                        </div>
+                  
+                    </div>
+
+                        <!-- Diapositiva 13 -->
+                        <div class="slide animate__animated animate__fadeInUp" id="con_mod_1_12"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display: none;">
+                            <h2 class="titulo">Conceptos Fundamentales del flujo y del Flujo Uniforme</h2><br>
+                            <h3>Cálculo y Diseño de Canales en Flujo Uniforme</h3><br>
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="animation-delay: 0.5s; text-align: justify; font-size: 18px; padding-left: 2%;">
+                                <strong>¡Gran trabajo!</strong> Has dado un paso importante en tu aprendizaje. Este
+                                logro es un reflejo de tu
+                                dedicación y esfuerzo. Continúa avanzando y sigue alcanzando tus metas. Recuerda que
+                                cada paso que das te lleva
+                                más cerca de tus sueños. ¡El éxito está a tu alcance!
+                            </p>
+                            <div class="animate__animated animate__wobble"
+                                style="animation-duration: 0.5s; text-align: center;">
+                                <img src="assets/dist/images/chulo.jpg" alt="Felicidades"
+                                    style="width: 60%; max-width: 200px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- Botones de navegación -->
+                    <div class="nav-buttons">
+                        <button class="nav-button back" onclick="cambiarDiapositiva('module_1', -1)" data-step="3"
+                            data-intro="Cuenta con botones para interactuar con las diapostivas, Regresa al paso anterior para revisar.
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Anterior</button>
+                        <button id="siguente1" class="nav-button next" onclick="cambiarDiapositiva('module_1', 1)"
+                            data-step="4"
+                            data-intro="Continúa al siguiente paso para avanzar.
+                            <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Siguiente</button>
+                    </div>
+                </div>
+
+                <div class="info" id="conten_modulo2" style="display:none;">
+                    <!-- Módulo 1 -->
+                    <div id="module_2" class="modul">
+                        <!-- Diapositiva 1 -->
+                        <div id="con_mod_2_1">
+
+
+                        </div>
+
+                        <!-- Diapositiva 2 -->
+                        <div id="con_mod_2_2" style="display:none;">
+
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div id="con_mod_2_3" style="display:none;">
+
+                        </div>
+                        <!-- diapositiva 4 -->
+                        <div id="con_mod_2_4" style="display:none;">
+
+                        </div>
+                        <!-- diapositiva 5 -->
+                        <div id="con_mod_2_5" style="display:none;">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botones de navegación -->
+            <!--        <div class="nav-buttons">
+                        <button id="modulo1" class="nav-button next" onclick="iniciarModulo('module_1')">Modulo
+                            1</button>
+                        <button id="atras2" class="nav-button back" onclick="cambiarDiapositiva2('module_2', -1)"
+                            style="display:none;">Anterior</button>
+                        <button id="siguente2" class="nav-button next"
+                            onclick="cambiarDiapositiva2('module_2', 1)">Siguiente</button>
+                        <button id="modulo3" class="nav-button next" onclick="iniciarModulo3('module_3')"
+                            style="display:none;">Modulo 3</button>
+
+                    </div> -->
+        </div>
+        <div class="info" id="conten_modulo3" style="display:none;">
+            <!-- Módulo 1 -->
+            <div id="module_3" class="modul">
+                <!-- Diapositiva 1 -->
+                <div id="con_mod_3_1">
+
+                </div>
+            </div>
+
+            <!-- Diapositiva 2 -->
+            <div id="con_mod_3_2" style="display:none;">
+
+
+            </div>
+
+            <!-- Diapositiva 3 -->
+            <div id="con_mod_3_3" style="display:none;">
+
+            </div>
+            <!-- Diapositiva 4 -->
+            <div id="con_mod_3_4" style="display:none;">
+
+            </div>
+
+
+        </div>
+        <!-- Botones de navegación -->
+        <!--        <div class="nav-buttons">
+                        <button id="btn_3" class="nav-button next" onclick="iniciarModulo2('module_2' , 0)">Modulo
+                            2</button>
+                        <button id="atras3" class="nav-button back" onclick="cambiarDiapositiva3('module_3', -1)"
+                            style="display:none;">Anterior</button>
+                        <button id="siguente3" class="nav-button next"
+                            onclick="cambiarDiapositiva3('module_3', 1)">Siguiente</button>
+
+                    </div> -->
+
+    </div>
+    </div>
+    </div>
+
+    </div>
+
+    <!-- Modal -->
+    <div id="recursos-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="contenido-modal">
+                <div class="section">
+                    <h2 style="color:#7d1541;">DECANO DE LA ESCUELA DE INGENIEROS Y OFICIAL DE EDUCACIÓN SUPERIOR</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/MayorJudyAndreaVaquiro.PNG"
+                            alt="Imagen Descriptiva" style="cursor: pointer; width: 80%; max-width: 300px;"
+                            id="imagen-video-1">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">MY Judy Andrea Vaquiro Horta</h3>
+                            <p style="margin-left: 20px;">
+                                En la Escuela de Ingenieros, nuestro propósito es formar profesionales de alto
+                                rendimiento
+                                en ingeniería civil, con una sólida base académica, ética y técnica que les permita
+                                enfrentar
+                                y resolver los desafíos que se les presenten. Desde la dirección de esta escuela, me he
+                                enfocado
+                                en construir un modelo educativo integral que garantice tanto el desarrollo de
+                                habilidades técnicas
+                                como el fortalecimiento de valores.
+                            </p>
+                        </div>
+                    
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">ASESOR DE COMANDO DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/SM.GERARDOVELASCO.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-2">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">SM Gerardo Velasco Molano</h3>
+                            <p style="margin-left: 20px;">
+                                Mi rol como Asesor de Comando implica ser la voz de los Suboficiales y Soldados, y
+                                asegurar
+                                que sus necesidades y aspiraciones sean escuchadas y atendidas. A través de mis
+                                funciones,
+                                busco construir un ambiente de respeto, profesionalismo y apoyo, en sintonía con los
+                                objetivos
+                                de nuestro Ejército Nacional.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">DIRECTOR DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/CoronelIBanez.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-3">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">TC Norbey Roberto Ibáñez Rodríguez</h3>
+                            <p style="margin-left: 20px;">
+                                Como director, mi propósito es orientar todos los esfuerzos de nuestra unidad conforme a
+                                las estrategias de formación de la Escuela, asegurando que cada proceso y acción
+                                contribuya al cumplimiento de los objetivos institucionales. En la Escuela de Ingenieros
+                                Militares, trabajamos con firmeza y dedicación para garantizar el desarrollo profesional
+                                y operativo de nuestro personal
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">SECRETARIO ACADÉMICO</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/TenienteUpegui.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-4">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">TE Geider Johann Upegui</h3>
+                            <p style="margin-left: 20px;">
+                                Como notario designado por el Consejo Académico y cuyo nombramiento debe ser notificado
+                                al ICFES, mi propósito es asegurar la correcta validación de certificados de estudio,
+                                diplomas y constancias, manteniendo al día la base de datos académica y documental de
+                                nuestra institución
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">DIRECTORA DEL PROGRAMA DE INGENIERÍA CIVIL A DISTANCIA</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/DraLucelly.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-5">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">Dra Lucelly Elvira Cuadro Benavides</h3>
+                            <p style="margin-left: 20px;">
+                                Mi propósito como directora de este programa es liderar un modelo académico que combine
+                                excelencia en la enseñanza y pertinencia en el ámbito profesional. Nuestra misión es
+                                proporcionar una formación de calidad que prepare a los estudiantes para enfrentar los
+                                desafíos de la ingeniería civil en contextos tanto militares como civiles, siempre
+                                adaptándonos a los avances tecnológicos y las necesidades del mercado
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="video-modal" class="modal" style="display: none;">
+        <div class="modal-content" style="width: 100%; max-width: 665px;">
+            <span class="close-video">&times;</span>
+            <video id="video-player" controls style="width: 100%;">
+                <source id="video-source" src="" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+        </div>
+    </div>
+
+    <script>
+        // Elementos de la modal y videos
+        const videoModal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('video-player');
+        const closeVideo = document.querySelector('.close-video');
+
+       // Rutas de los videos
+       const videos = {
+            'imagen-video-1': 'assets/dist/images/MayorJudyAndreaVaquiro.mp4',
+            'imagen-video-2': 'assets/dist/images/SM.GERARDOVELASCO.mp4',
+            'imagen-video-3': 'assets/dist/images/CoronelIBanez.mp4',
+            'imagen-video-4': 'assets/dist/images/TenienteUpegui.mp4',
+            'imagen-video-5': 'assets/dist/images/DraLucelly.mp4',
+
+        };
+
+        // Abrir modal de video correspondiente
+        document.querySelectorAll('img[id^="imagen-video"]').forEach(img => {
+            img.addEventListener('click', () => {
+                const videoSrc = videos[img.id];
+                if (videoSrc) {
+                    videoPlayer.src = videoSrc;
+                    videoPlayer.play();
+                    videoModal.style.display = 'block';
+                }
+            });
+        });
+
+        // Cerrar modal y pausar video
+        closeVideo.addEventListener('click', () => {
+            videoModal.style.display = 'none';
+            videoPlayer.pause();
+            videoPlayer.currentTime = 0;
+        });
+
+        // Cerrar modal cuando se hace clic fuera del contenido
+        window.addEventListener('click', (event) => {
+            if (event.target === videoModal) {
+                videoModal.style.display = 'none';
+                videoPlayer.pause();
+                videoPlayer.currentTime = 0;
+            }
+        });
+    </script>
+   <footer>
+
+     <div class="footer-content">
+            <div class="audio-player">
+                <audio id="audio_intro" src="assets/dist/audios/intro.mp3"></audio>
+                <audio id="audio" src="assets/dist/audios/con_mod_1_1.mp3"></audio>
+
+                <!-- Botón con play/pausa y control de velocidad adentro -->
+                <button id="btn_intro">
+                    <span class="button-text">Introducción</span>
+                    <i class="fas fa-play"></i>
+
+                    <!-- Mini botón de velocidad -->
+                    <span id="btn_speed" class="speed-control">1x</span>
+                </button>
+
+
+                <button id="play-pause-btn">
+                    <span class="button-text">Iniciar Audio</span>
+                    <i class="fas fa-play"></i>
+                    <!-- Mini botón velocidad -->
+                    <span id="btn_speed_player" class="speed-control">1x</span>
+                </button>
+
+            </div>
+        </div>
+
+
+    <div class="footer-content" data-step="6" data-intro="O puedes vistarnos en nuestras redes sociales">
+        <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://spotify.com" target="_blank" class="social-icon"><i class="fab fa-spotify"></i></a>
+        <a href="https://tiktok.com" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>
+    </div>
+</footer>
+    <script>
+        // Obtener el modal
+        var modal = document.getElementById("recursos-modal");
+
+        // Obtener el botón que abre el modal
+        var btn = document.getElementById("recursos-btn");
+
+        // Obtener el elemento <span> que cierra la modal
+        var span = document.getElementsByClassName("close")[0];
+
+        // Cuando el usuario hace clic en el botón, abrir la modal
+        btn.onclick = function () {
+            modal.style.display = "block";
+        }
+
+        // Cuando el usuario hace clic en <span> (x), cerrar la modal
+        span.onclick = function () {
+            modal.style.display = "none";
+        }
+
+        // Cuando el usuario hace clic en cualquier parte fuera de la modal, cerrarla
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/intro.js/minified/intro.min.js"></script>
+    <script src="app.js"></script>
+    <script src="SCORM_API_wrapper.js"></script>
+    <script src="scorm.js"></script>
+</body>
+
+</html>
